@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cn04o3rdiyj4x"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0uc03"]
+
+[node name="Pawn" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_0uc03")
